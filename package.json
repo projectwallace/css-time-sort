@@ -42,7 +42,7 @@
 		"lint": "oxlint; oxfmt --check"
 	},
 	"devDependencies": {
-		"@projectwallace/preset-oxlint": "^0.0.11",
+		"@projectwallace/preset-oxlint": "^0.0.13",
 		"c8": "^12.0.0",
 		"oxfmt": "^0.70.0",
 		"oxlint": "^1.51.0",
