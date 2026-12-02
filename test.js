@@ -2,7 +2,7 @@ import { suite } from 'uvu'
 import * as assert from 'uvu/assert'
 import { convert, compare } from './index.js'
 
-let test_convert = suite('convert')
+const test_convert = suite('convert')
 
 test_convert('weird casing', () => {
 	// Weird, but valid casing
@@ -100,7 +100,7 @@ test_convert('converts unprocessable values', () => {
 
 test_convert.run()
 
-let test_compare = suite('compare')
+const test_compare = suite('compare')
 
 test_compare('it sorts time', () => {
 	assert.equal(['2s', '1s'].sort(compare), ['1s', '2s'])
