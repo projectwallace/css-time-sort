@@ -39,11 +39,14 @@
 		"test": "npx c8 --reporter=lcov uvu",
 		"check": "tsc --noEmit",
 		"build": "tsdown",
-		"lint": "oxlint; oxfmt --check"
+		"lint": "oxlint; oxfmt --check",
+		"knip": "knip",
+		"precommit": "pnpm test && pnpm check && pnpm lint && pnpm knip"
 	},
 	"devDependencies": {
 		"@projectwallace/preset-oxlint": "^0.0.11",
 		"c8": "^12.0.0",
+		"knip": "^6.50.0",
 		"oxfmt": "^0.70.0",
 		"oxlint": "^1.51.0",
 		"publint": "^0.3.18",
