@@ -1,6 +1,6 @@
 import { suite } from 'uvu'
 import * as assert from 'uvu/assert'
-import { convert, compare } from './index.js'
+import { convert, compare } from './index.ts'
 
 const test_convert = suite('convert')
 

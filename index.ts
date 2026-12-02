@@ -3,14 +3,12 @@ const S_REGEX = /\d+s$/i
 
 /**
  * Compare two CSS <time> values
- * @param {string} a
- * @param {string} b
- * @returns {number} 0 if equal, smaller than 0 if A is less than B, >0 if A is greater than B. `ms` will be sorted before `s`
+ * @returns 0 if equal, smaller than 0 if A is less than B, >0 if A is greater than B. `ms` will be sorted before `s`
  * @example
  * compare('1s', '2s') // -1
  * compare('1000ms', '1s') // 0
  */
-export function compare(a, b) {
+export function compare(a: string, b: string): number {
 	const A = convert(a)
 	const B = convert(b)
 
@@ -24,8 +22,6 @@ export function compare(a, b) {
 
 /**
  * Convert a time string to ms
- * @param {string} time
- * @returns {number}
  * @example
  * convert('1s') // 1000
  * convert('1ms') // 1
@@ -33,7 +29,7 @@ export function compare(a, b) {
  * convert('var(--foo)') // Number.MAX_SAFE_INTEGER - 1
  * convert('bars') // Number.MAX_SAFE_INTEGER
  */
-export function convert(time) {
+export function convert(time: string): number {
 	if (MS_REGEX.test(time)) {
 		return Number(time.slice(0, time.length - 2))
 	}
