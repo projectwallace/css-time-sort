@@ -45,17 +45,17 @@
 	},
 	"devDependencies": {
 		"@projectwallace/preset-oxlint": "^0.0.13",
-		"knip": "^6.50.0",
-		"oxfmt": "^0.81.0",
-		"oxlint": "^1.96.0",
+		"knip": "^6.48.0",
+		"oxfmt": "^0.80.0",
+		"oxlint": "^1.95.0",
 		"publint": "^0.3.25",
-		"tsdown": "^0.23.8",
+		"tsdown": "^0.23.7",
 		"typescript": "^7.0.2"
 	},
 	"engines": {
 		"node": ">=18.0.0",
 		"pnpm": ">=11.0.0"
 	},
-	"packageManager": "pnpm@11.1.1",
+	"packageManager": "pnpm@11.16.0",
 	"issues": "https://github.com/projectwallace/css-time-sort/issues"
 }
